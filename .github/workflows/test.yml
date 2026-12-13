@@ -30,7 +30,7 @@ jobs:
       TERM: dumb
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
       - name: Setup scala environment
         uses: olafurpg/setup-scala@v14
         with:
